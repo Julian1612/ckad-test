@@ -1,0 +1,11 @@
+### 3. CKAD Challenge: ServiceAccount und Pod-Link 🔑
+
+**Ziel:** Erstelle einen dedizierten ServiceAccount und weise ihn einem Pod zu.
+
+**Anforderungen (3 Punkte):**
+
+1.  **Namespace:** Erstelle den Namespace 'app-security-ns'.
+2.  **ServiceAccount (1 Punkt):** Erstelle einen ServiceAccount namens 'reader-sa' in diesem Namespace.
+3.  **Pod (2 Punkte):** Erstelle einen Pod namens 'auth-pod' im selben Namespace, der explizit den 'reader-sa' ServiceAccount nutzt.
+
+Deine Lösung muss in `solution.yaml` gespeichert werden.
